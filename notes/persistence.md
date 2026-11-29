@@ -36,7 +36,7 @@ Persistence gives the graph a memory of the run. It powers: multi-turn conversat
 | In-memory saver | Tests, demos (lost on restart) |
 | SQLite saver | Local dev, small apps |
 | Postgres saver | Production (call its setup step once to create tables) |
-| Agent Server | Handled for you; don't supply your own |
+| Agent Server | Built in (Postgres by default); change the backend via `langgraph.json` (MongoDB or custom, alpha) |
 
 ## Key API
 
@@ -66,7 +66,7 @@ Persistence gives the graph a memory of the run. It powers: multi-turn conversat
 - **Same `thread_id` = same conversation.** Reusing ids across users leaks history; derive from user + chat and enforce ownership.
 - **In-memory saver loses everything on restart.** Use SQLite/Postgres beyond demos.
 - **Postgres needs setup** (create tables) before first use.
-- **Agent Server provides persistence automatically.** Adding your own checkpointer to a graph deployed there is a mistake.
+- **Agent Server provides persistence automatically.** Configure the backend in `langgraph.json`; don't compile a checkpointer into a graph served there.
 - **State is serialized.** Non-serializable values (clients, sockets) will fail; keep them out of state.
 - **History grows.** Long threads accumulate messages; trim or summarize (sheet 10) and plan retention.
 - **Time travel has two uses: replay and fork.** Replay re-runs from a past checkpoint (steps before it are reused, steps after it execute again). Fork changes state at a checkpoint (`updateState`), then resumes, starting a new branch. Past checkpoints are kept in both cases; the previous run's history is not edited in place.
