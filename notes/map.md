@@ -62,7 +62,7 @@ flowchart TB
 
 ## Gotchas
 
-- **Agent Server handles persistence for you.** Don't compile your graph with your own checkpointer for it. In a **custom backend** you must compile with one yourself.
+- **Agent Server handles persistence for you** (Postgres by default). To change the backend, configure it in `langgraph.json` (checkpointer / store keys) rather than compiling a checkpointer into the graph. In a **custom backend** you must compile with one yourself.
 - **No `thread_id` in config → no memory.** Both paths need it (`configurable.thread_id`).
 - **Interrupts require a checkpointer.** No persistence, no pause/resume.
 - **Auth lives in different places:** Agent Server = custom auth handler (+ thread ownership via metadata). Custom backend = your own middleware.
