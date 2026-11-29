@@ -55,20 +55,21 @@ Read in order the first time. Afterwards, jump to the layer you need.
 |---|---|---|
 | 1 | [agent-server-vs-custom-backend](notes/agent-server-vs-custom-backend.md) | Decision table: Agent Server or your own backend |
 | 2 | [auth-and-thread-ownership](notes/auth-and-thread-ownership.md) | Auth handlers, thread ownership, transport layer |
-| 3 | [frontend-usestream](notes/frontend-useStream.md) | `useStream`, rendering messages and interrupts |
+| 3 | [frontend-usestream](notes/frontend-usestream.md) | `useStream`, rendering messages and interrupts |
 
-### Layer 4: Patterns (planned)
+### Layer 4: Patterns
 
-A "which pattern for which problem" table, then one page per pattern (diagram + skeleton):
+Start with the overview: a decision diagram and a "which pattern for which problem" table. Then one page per pattern (diagram + skeleton).
 
 | Sheet | Pattern |
 |---|---|
-| react-agent | Tool-calling loop |
-| rag-agent | Retrieval as a tool |
-| router | Classify, then branch |
+| [patterns-overview](notes/patterns-overview.md) | Which pattern for which problem, comparison, how patterns combine |
+| [react-agent](notes/react-agent.md) | Tool-calling loop |
+| [rag-agent](notes/rag-agent.md) | Retrieval as a tool, optional grading and query rewriting |
+| [router](notes/router.md) | Classify, then branch |
 | supervisor-multi-agent | One coordinator, many specialist agents |
-| plan-and-execute | Plan first, then run steps |
-| human-approval-flow | Pause for approval before actions |
+| plan-and-execute | Plan first, then run steps, replan when needed |
+| [human-approval-flow](notes/human-approval-flow.md) | Pause for approval before actions |
 
 ## Suggested ways to revise
 
