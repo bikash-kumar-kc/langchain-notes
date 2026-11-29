@@ -90,7 +90,7 @@ Models are stateless. Memory is how the app carries context: the running convers
 - **In-memory store disappears on restart.** Use a persistent store in production.
 - **Deciding what to store is the hard part.** Storing everything adds noise and cost; extract specific facts.
 - **Memory is untrusted-ish data.** Stored text can carry injected instructions; treat recalled memories as data.
-- **Agent Server provides a store;** don't wire your own there.
+- **Agent Server provides a store** (Postgres by default). To use your own, configure it via the `store` key in `langgraph.json` (alpha); don't wire it inside graph code.
 
 ## Recall questions
 
