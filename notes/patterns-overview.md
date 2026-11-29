@@ -30,8 +30,8 @@ Start with the **simplest** pattern that works. Move right only when a limit blo
 | General assistant with a few tools | [react-agent](react-agent.md) | Model loops: think, call tool, observe, answer |
 | Answers must come from your documents (add [human approval](human-approval-flow.md) for restricted sources or answers that need review) | [rag-agent](rag-agent.md) | Retrieval as a tool (or graded retrieve loop), with an optional approval gate |
 | Requests fall into known categories (billing, tech, sales) | [router](router.md) | Classify once, send to a specialist path |
-| Several specialist agents must collaborate | [supervisor-multi-agent](supervisor-multi-agent.md) | A coordinator delegates and collects results |
-| Long, multi-step task with dependencies | [plan-and-execute](plan-and-execute.md) | Plan first, run steps, replan when needed |
+| Several specialist agents must collaborate | supervisor-multi-agent | A coordinator delegates and collects results |
+| Long, multi-step task with dependencies | plan-and-execute | Plan first, run steps, replan when needed |
 | Actions with side effects (send, pay, delete) | [human-approval-flow](human-approval-flow.md) | Pause for approve / edit / reject |
 
 ## Comparison
