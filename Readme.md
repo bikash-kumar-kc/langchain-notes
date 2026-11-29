@@ -55,7 +55,7 @@ Read in order the first time. Afterwards, jump to the layer you need.
 |---|---|---|
 | 1 | [agent-server-vs-custom-backend](notes/agent-server-vs-custom-backend.md) | Decision table: Agent Server or your own backend |
 | 2 | [auth-and-thread-ownership](notes/auth-and-thread-ownership.md) | Auth handlers, thread ownership, transport layer |
-| 3 | [frontend-usestream](notes/frontend-usestream.md) | `useStream`, rendering messages and interrupts |
+| 3 | [frontend-usestream](notes/frontend-useStream.md) | `useStream`, rendering messages and interrupts |
 
 ### Layer 4: Patterns (planned)
 
