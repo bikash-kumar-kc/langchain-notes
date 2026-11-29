@@ -30,7 +30,7 @@ Hand-rolling SSE parsing, message merging, cancellation, and interrupt handling 
 
 | Option | Purpose |
 |---|---|
-| `apiUrl` | Agent Server URL (or your backend with a matching transport) |
+| `apiUrl` | Agent Server URL (or your custom backend with a matching transport) |
 | `assistantId` | Which graph to run |
 | `threadId` / `onThreadId` | Bind to an existing thread / learn the new thread id |
 | `messagesKey` | State key that holds messages (default `messages`) |
